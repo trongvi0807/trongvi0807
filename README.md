@@ -1,3 +1,5 @@
+<!-- GitHub profile README for trongvi0807/trongvi0807. -->
+
 <div align="center">
   <img src="./banner-trongvi.svg" alt="Hi, I'm Trong Vi — Java Backend Developer" width="100%" />
   <h2>☕ Java Backend Developer</h2>
