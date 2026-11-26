@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="64" viewBox="0 0 800 64" role="img" aria-labelledby="title">
+<title id="title">Java backend. Always learning.</title>
+<defs><clipPath id="reveal"><rect x="63" y="0" width="674" height="64"><animate attributeName="width" values="0;674;674;0;0" keyTimes="0;.4;.8;.9;1" dur="9s" repeatCount="indefinite"/></rect></clipPath></defs>
+<g clip-path="url(#reveal)"><text x="400" y="42" text-anchor="middle" font-family="Consolas,monospace" font-size="29" font-weight="600" fill="#9473c7">Java backend. Always learning.</text></g>
+</svg>
